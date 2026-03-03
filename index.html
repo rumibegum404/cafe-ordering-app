@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyBreak Cafe - Order Online</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="cafe-name">StudyBreak Café</h1>
+    <p class="tagline">Order fast, pick up easy</p>
+  </header>
+
+  <main class="main">
+
+    <section class="menu-section">
+      <h2 class="section-title">Menu</h2>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-id="1" data-name="Cappuccino" data-price="3.50">
+          <span class="menu-icon">☕</span>
+          <h3 class="item-name">Cappuccino</h3>
+          <p class="item-price">£3.50</p>
+          <button type="button" class="btn btn-add">Add to cart</button>
+        </div>
+
+        <div class="menu-card" data-id="2" data-name="Latte" data-price="3.80">
+          <span class="menu-icon">🥛</span>
+          <h3 class="item-name">Latte</h3>
+          <p class="item-price">£3.80</p>
+          <button type="button" class="btn btn-add">Add to cart</button>
+        </div>
+
+        <div class="menu-card" data-id="3" data-name="Chicken Sandwich" data-price="4.50">
+          <span class="menu-icon">🥪</span>
+          <h3 class="item-name">Chicken Sandwich</h3>
+          <p class="item-price">£4.50</p>
+          <button type="button" class="btn btn-add">Add to cart</button>
+        </div>
+
+        <div class="menu-card" data-id="4" data-name="Veg Burger" data-price="5.00">
+          <span class="menu-icon">🍔</span>
+          <h3 class="item-name">Veg Burger</h3>
+          <p class="item-price">£5.00</p>
+          <button type="button" class="btn btn-add">Add to cart</button>
+        </div>
+
+        <div class="menu-card" data-id="5" data-name="French Fries" data-price="2.50">
+          <span class="menu-icon">🍟</span>
+          <h3 class="item-name">French Fries</h3>
+          <p class="item-price">£2.50</p>
+          <button type="button" class="btn btn-add">Add to cart</button>
+        </div>
+
+        <div class="menu-card" data-id="6" data-name="Chocolate Cake" data-price="3.20">
+          <span class="menu-icon">🍰</span>
+          <h3 class="item-name">Chocolate Cake</h3>
+          <p class="item-price">£3.20</p>
+          <button type="button" class="btn btn-add">Add to cart</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cart-section">
+      <h2 class="section-title">Your Cart</h2>
+      <div class="cart-content">
+        <ul class="cart-list">
+        </ul>
+        <div class="cart-summary">
+          <p class="cart-total-items">Total items: <span id="total-items">0</span></p>
+          <p class="cart-total-price">Total price: <span id="total-price">£0.00</span></p>
+        </div>
+        <button type="button" class="btn btn-checkout" id="checkout-btn">Checkout</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- this message shows after checkout -->
+  <div class="confirmation-overlay" id="confirmation-overlay">
+    <div class="confirmation-box">
+      <p class="confirmation-message">✅ Order successful! Thank you.</p>
+      <button type="button" class="btn btn-close-confirm" id="close-confirm">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
